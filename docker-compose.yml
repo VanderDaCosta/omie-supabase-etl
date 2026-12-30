@@ -1,0 +1,22 @@
+services:
+  omie-runner:
+    platform: linux/amd64
+    build: .
+    container_name: omie-runner
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      TZ: America/Sao_Paulo
+      # Intervalo entre scripts (segundos)
+      DELAY_SECONDS: 20
+      # Janela incremental (dias) — busca os últimos N dias para capturar mudanças/cancelamentos
+      LOOKBACK_DAYS: 15
+      SCRIPTS_FOLDER: /app/scripts
+      PATTERN: "[12]-*.py"
+      CONTINUE_ON_ERROR: 1
+      # Horários de execução no formato HH:MM separados por vírgula (horário de Brasília)
+      SCHEDULE_TIMES: "06:30,12:00"
+    volumes:
+      # Monta a pasta do projeto: mudanças no código valem sem refazer a imagem
+      - ./:/app

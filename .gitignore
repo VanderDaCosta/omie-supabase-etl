@@ -1,0 +1,25 @@
+# Credenciais — nunca versionar
+.env
+.env.*
+!.env.example
+
+# Ambientes virtuais
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Saídas geradas
+*.xlsx
+*.csv
+
+# VS Code / sistema
+.vscode/
+desktop.ini
+Thumbs.db
+
+*.json
+*.pbix
+*.log
+.pytest_cache/

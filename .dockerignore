@@ -1,0 +1,22 @@
+# Credenciais — NUNCA devem entrar na imagem Docker
+.env
+
+# Ambientes virtuais
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Arquivos gerados localmente
+*.xlsx
+*.csv
+
+# VS Code / sistema
+.vscode/
+desktop.ini
+Thumbs.db
+
+# Repositório
+.git/
+tests/

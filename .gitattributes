@@ -1,0 +1,3 @@
+* text=auto
+# O Linux do container não executa scripts com fim de linha do Windows
+*.sh text eol=lf
